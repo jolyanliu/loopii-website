@@ -7,22 +7,22 @@
 <meta name="supported-color-schemes" content="light only">
 <link rel="icon" type="image/png" href="whitelogo.png">
 <link rel="apple-touch-icon" href="whitelogo.png">
-<title>Loopii — See What’s Happening Here</title>
-<meta name="description" content="Loopii is a living local map. Discover nearby Waves and activities, meet in real life, and leave the next story attached to the place.">
+<title>Loopii — Open a Photo Studio on Your Little Street</title>
+<meta name="description" content="Loopii turns your real photos into a cosy studio game. Hang every shot in your Wave Studio, welcome friends who drop by, and grow from one desk to a five-star studio on your street.">
 <link rel="canonical" href="https://loopii.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Loopii">
-<meta property="og:title" content="Loopii — See What’s Happening Here">
-<meta property="og:description" content="Discover nearby Waves and activities, meet in real life, and leave the next story attached to the place.">
+<meta property="og:title" content="Loopii — Open a Photo Studio on Your Little Street">
+<meta property="og:description" content="Shoot real moments, welcome visitors and grow your Wave Studio from one desk to five stars on your little street.">
 <meta property="og:url" content="https://loopii.io/">
-<meta property="og:image" content="https://loopii.io/loopii-social-preview-v2.jpg">
+<meta property="og:image" content="https://loopii.io/loopii-social-preview-v3.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="628">
-<meta property="og:image:alt" content="A living local map connecting nearby activities and place-based stories">
+<meta property="og:image:alt" content="A Wave Studio photo shop on a Loopii little street">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Loopii — See What’s Happening Here">
-<meta name="twitter:description" content="A living local map for nearby Waves, activities and place-based stories.">
-<meta name="twitter:image" content="https://loopii.io/loopii-social-preview-v2.jpg">
+<meta name="twitter:title" content="Loopii — Open a Photo Studio on Your Little Street">
+<meta name="twitter:description" content="Shoot real moments, welcome visitors and grow your Wave Studio to five stars.">
+<meta name="twitter:image" content="https://loopii.io/loopii-social-preview-v3.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
 <style>
 :root {
@@ -2162,6 +2162,45 @@ footer {
 .download-art img { width: 125%; max-width: 680px; transform: translate(2%, 11%); filter: drop-shadow(0 24px 30px rgba(72,33,123,.15)); }
 .download-glow { position: absolute; width: 360px; height: 360px; right: -50px; bottom: -90px; border-radius: 50%; background: linear-gradient(135deg,rgba(111,64,246,.18),rgba(255,54,151,.22)); filter: blur(3px); }
 
+/* WAVE STUDIO GAME */
+.street-device { position: relative; width: min(360px, 100%); overflow: hidden; border: 9px solid #161522; border-radius: 52px; background: #161522; box-shadow: 0 42px 80px rgba(61, 27, 116, 0.25), 0 9px 25px rgba(47, 25, 81, 0.16); }
+.street-device img { display: block; width: 100%; height: auto; border-radius: 43px; }
+.hero-v2-product .map-callout.activity-note { right: 0; bottom: 22%; }
+.hero-v2-product .lumi-float { right: 0; }
+.studio-loop { background: linear-gradient(180deg, #fbf8ff 0%, #fff 100%); }
+.studio-flow { grid-template-columns: repeat(4, 1fr); }
+.studio-flow::before { left: 12%; right: 12%; }
+.studio-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 72px; }
+.studio-card { display: flex; flex-direction: column; min-height: 360px; padding: 28px; border-radius: 28px; background: #13111f; color: #fff; overflow: hidden; }
+.studio-tag { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: #c7a7ff; font-size: 10px; font-weight: 750; letter-spacing: 1.8px; text-transform: uppercase; }
+.studio-tag em { padding: 3px 8px; border-radius: 999px; background: rgba(199,167,255,.16); color: #e6d6ff; font-style: normal; letter-spacing: .6px; }
+.studio-card h3 { margin-top: 8px; font-size: 24px; letter-spacing: -.7px; }
+.studio-card > p { margin-top: 9px; color: #aaa5b6; font-size: 13px; line-height: 1.65; }
+.studio-shot { position: relative; flex: 1; min-height: 220px; margin-top: 22px; border-radius: 20px; overflow: hidden; }
+.studio-shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+.star-ladder { flex: 1; display: grid; gap: 7px; margin-top: 22px; padding: 0; list-style: none; }
+.star-ladder li { display: grid; grid-template-columns: 74px 1fr; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 14px; background: rgba(255,255,255,.06); }
+.star-ladder b { color: #ffc93d; font-size: 12px; letter-spacing: 1px; }
+.star-ladder span { color: #d8d3e2; font-size: 12px; line-height: 1.4; }
+.star-ladder li:last-child { background: linear-gradient(90deg, rgba(116,64,239,.45), rgba(255,74,158,.3)); }
+.request-list { flex: 1; display: grid; align-content: center; gap: 10px; margin-top: 22px; }
+.request-list span { display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 16px; background: rgba(255,255,255,.07); color: #ece8f3; font-size: 13px; }
+.request-list i { font-style: normal; font-size: 20px; }
+.request-list em { margin-left: auto; color: #ffc93d; font-size: 11px; font-style: normal; font-weight: 700; }
+.studio-note { max-width: 760px; margin: 34px auto 0; color: #8a8496; font-size: 12px; line-height: 1.6; text-align: center; }
+@media (max-width: 900px) {
+  .studio-flow { grid-template-columns: repeat(2, 1fr); row-gap: 40px; }
+  .studio-flow::before { display: none; }
+  .studio-cards { grid-template-columns: 1fr; }
+  .studio-shot { min-height: 420px; }
+}
+@media (max-width: 640px) {
+  .studio-flow { grid-template-columns: 1fr; }
+  .studio-flow::before { display: block; }
+  .street-device { width: min(320px, 86vw); border-width: 7px; border-radius: 44px; }
+  .street-device img { border-radius: 37px; }
+}
+
 .legacy-home[hidden] { display: none !important; }
 
 @media (max-width: 900px) {
@@ -2196,6 +2235,7 @@ footer {
 <nav class="nav-v2">
   <a href="#" class="nav-logo"><img src="colorlogo.png" alt="Loopii" class="nav-logo-img"></a>
   <div class="nav-links">
+    <a href="#studio">Wave Studio</a>
     <a href="#how">How Waves work</a>
     <a href="#features">Explore Loopii</a>
     <a href="#organisers">For organisers</a>
@@ -2207,11 +2247,11 @@ footer {
 <section class="hero-v2">
   <div class="hero-v2-inner">
     <div class="hero-v2-copy">
-      <div class="hero-v2-eyebrow">PEOPLE · PLACES · STORIES</div>
-      <h1>See what’s<br>happening <span>here.</span></h1>
-      <p class="hero-v2-lead">Loopii is a living local map. Discover nearby Waves and activities, meet in real life, and leave the next story attached to the place.</p>
-      <div class="hero-v2-flow" aria-label="Discover, join, and leave a story">
-        <span>Discover</span><i>→</i><span>Join or start</span><i>→</i><span>Leave a story</span>
+      <div class="hero-v2-eyebrow">A PHOTO STUDIO GAME</div>
+      <h1>Open a photo studio<br>on your <span>little street.</span></h1>
+      <p class="hero-v2-lead">Loopii turns the photos you really take into a cosy shop to run. Hang every shot in your Wave Studio, welcome friends who drop by and like your work, and grow from one desk to a five-star studio.</p>
+      <div class="hero-v2-flow" aria-label="Shoot, welcome visitors, level up">
+        <span>Shoot</span><i>→</i><span>Welcome visitors</span><i>→</i><span>Level up</span>
       </div>
       <div class="store-actions">
         <a href="https://apps.apple.com/app/id6760251930" class="store-button store-button-dark" aria-label="Download Loopii on the App Store">
@@ -2225,47 +2265,83 @@ footer {
       </div>
     </div>
 
-    <div class="hero-v2-product" aria-label="Loopii living map preview">
-      <div class="map-device">
-        <div class="map-road r1"></div>
-        <div class="map-road r2"></div>
-        <div class="map-road r3"></div>
-        <div class="map-location"><i>◆</i> Location <span aria-hidden="true"></span></div>
-        <div class="map-search"><b>⌕</b> Search activities, Waves or places</div>
-        <div class="map-tabs"><span>Nearby</span><span>Wave</span><span>Activities</span></div>
-        <div class="map-filter" aria-label="Map filters">☷</div>
-        <div class="wave-bubble w1" aria-label="Coffee Wave">☕</div>
-        <div class="wave-bubble w2" aria-label="Sunset Wave">🌅</div>
-        <div class="wave-bubble w3" aria-label="Photo Wave">📷</div>
-        <div class="activity-pin p1" aria-label="Tennis activity"><span>🎾</span></div>
-        <div class="activity-pin p2" aria-label="Running activity"><span>🏃</span></div>
-        <div class="you-dot" aria-label="Your location"></div>
-        <div class="map-sheet">
-          <div class="sheet-handle"></div>
-          <div class="sheet-title">Explore nearby</div>
-          <div class="sheet-meta">3 Waves nearby · 69 activities coming up</div>
-          <div class="sheet-section"><i>◎</i> Nearby Waves <b>3</b></div>
-          <div class="sheet-card">
-            <div class="wave-rings">◎</div>
-            <div class="sheet-card-copy">
-              <strong>NEARBY WAVE</strong>
-              <b>Sunset coffee at the park</b>
-              <small>Open now · 240 m away</small>
-            </div>
-          </div>
-        </div>
-        <div class="map-bottom-nav" aria-label="Loopii app navigation preview">
-          <span class="active">◆<small>Map</small></span>
-          <span>◇<small>Explore</small></span>
-          <span class="wave-action">◎</span>
-          <span>□<small>Chat</small></span>
-          <span>○<small>Me</small></span>
-        </div>
+    <div class="hero-v2-product" aria-label="Loopii little street preview">
+      <div class="street-device">
+        <img src="studio-street.jpg" width="720" height="1560" alt="Jolyan’s three-star Wave Studio on a Loopii little street, with neighbours’ shops nearby and an Add photo button">
       </div>
-      <div class="lumi-float"><strong>✦ Lumi</strong>I found a Wave nearby that matches your afternoon.</div>
-      <div class="map-callout wave-note"><strong>◎ WAVE</strong><span>Moments that stay connected to a place.</span></div>
-      <div class="map-callout activity-note"><strong>◆ ACTIVITY</strong><span>Something happening at a time and place.</span></div>
+      <div class="lumi-float"><strong>✦ Lumi</strong>A neighbour just dropped by and liked your sunset photo.</div>
+      <div class="map-callout wave-note"><strong>◎ YOUR WAVE STUDIO</strong><span>Every photo you hang fills your shop.</span></div>
+      <div class="map-callout activity-note"><strong>★ 1–5 STARS</strong><span>Your storefront grows as you do.</span></div>
     </div>
+  </div>
+</section>
+
+<!-- WAVE STUDIO GAME -->
+<section class="v2-section studio-loop" id="studio">
+  <div class="v2-inner">
+    <div class="v2-heading reveal">
+      <div class="v2-kicker">Your Wave Studio</div>
+      <h2>Every photo you take<br>grows your shop.</h2>
+      <p>Your camera is the only thing your studio needs. Go out, shoot what you see, and come back to a shop that keeps getting busier.</p>
+    </div>
+
+    <div class="flow-grid studio-flow">
+      <article class="flow-step reveal">
+        <div class="flow-num">1</div>
+        <h3>Shoot</h3>
+        <p>Tap Add photo, take a picture or pick one from today, and hang it on your studio wall. New photos earn Wave coins.</p>
+      </article>
+      <article class="flow-step reveal">
+        <div class="flow-num">2</div>
+        <h3>Welcome visitors</h3>
+        <p>Friends and neighbours wander in from the street. Each like leaves a flower at your door and brings a few more coins.</p>
+      </article>
+      <article class="flow-step reveal">
+        <div class="flow-num">3</div>
+        <h3>Level up</h3>
+        <p>Spend coins on furniture, paint and plants. Earn stars and watch your storefront change, from one desk to a studio full of flowers.</p>
+      </article>
+      <article class="flow-step reveal">
+        <div class="flow-num">4</div>
+        <h3>Unlock</h3>
+        <p>Daily requests, neighbour stories and real city events give you a new reason to head out with your camera.</p>
+      </article>
+    </div>
+
+    <div class="studio-cards">
+      <article class="studio-card street-card reveal">
+        <div class="studio-tag">Your little street <em>Preview</em></div>
+        <h3>A shop among friends</h3>
+        <p>Open the app and you are home. Your studio sits on a street with your friends’ shops, one tap from going inside.</p>
+        <div class="studio-shot"><img src="studio-street.jpg" width="720" height="1560" loading="lazy" alt="A Wave Studio on the little street"></div>
+      </article>
+
+      <article class="studio-card stars-card reveal">
+        <div class="studio-tag">Five stars, five storefronts <em>Coming soon</em></div>
+        <h3>Watch your shop grow</h3>
+        <p>Stars come from real likes and visits plus your own effort, so nobody can just buy their way up. Stars never drop.</p>
+        <ol class="star-ladder" aria-label="Studio star levels">
+          <li><b>★</b><span>A blank little shop and one desk</span></li>
+          <li><b>★★</b><span>A shop sign and window flower boxes</span></li>
+          <li><b>★★★</b><span>A garden fence and a display board outside</span></li>
+          <li><b>★★★★</b><span>A café corner under a sun umbrella</span></li>
+          <li><b>★★★★★</b><span>A studio in full bloom, front and centre on the street</span></li>
+        </ol>
+      </article>
+
+      <article class="studio-card story-card reveal">
+        <div class="studio-tag">Stories &amp; events <em>Coming soon</em></div>
+        <h3>A reason to go out today</h3>
+        <p>Every day brings small photo requests. Neighbours have stories of their own, and real activities in your city put an event stamp on your shots.</p>
+        <div class="request-list" aria-hidden="true">
+          <span><i>☁️</i>Shoot today’s sky<em>+ coins</em></span>
+          <span><i>🌸</i>Visit two friends’ studios<em>+ coins</em></span>
+          <span><i>🎟️</i>Join a real event nearby<em>stamp</em></span>
+        </div>
+      </article>
+    </div>
+
+    <p class="studio-note reveal">The Wave Studio game is rolling out in stages. Images are previews of the upcoming little street. Earning Wave coins from photos, star levels, daily requests and stories are on the way, and rewards may change before they reach your app.</p>
   </div>
 </section>
 
@@ -2338,33 +2414,6 @@ footer {
     </div>
 
     <div class="wave-principle reveal">The activity can finish. <strong>The place story keeps growing.</strong></div>
-  </div>
-</section>
-
-<!-- PRODUCT LOOP -->
-<section class="v2-section loop-flow">
-  <div class="v2-inner">
-    <div class="v2-heading reveal">
-      <div class="v2-kicker">How Loopii works</div>
-      <h2>See it. Join it.<br>Add the next story.</h2>
-    </div>
-    <div class="flow-grid">
-      <article class="flow-step reveal">
-        <div class="flow-num">1</div>
-        <h3>Discover</h3>
-        <p>Explore nearby Waves, people and upcoming activities on the map.</p>
-      </article>
-      <article class="flow-step reveal">
-        <div class="flow-num">2</div>
-        <h3>Join or start</h3>
-        <p>Join what is happening, or start a Wave around a time, place and shared interest.</p>
-      </article>
-      <article class="flow-step reveal">
-        <div class="flow-num">3</div>
-        <h3>Leave a story</h3>
-        <p>Meet in real life, then add an on-site moment that stays connected to the place.</p>
-      </article>
-    </div>
   </div>
 </section>
 
@@ -2458,8 +2507,8 @@ footer {
   <div class="v2-inner">
     <div class="download-panel reveal">
       <div class="download-copy">
-        <h2>Your city is already moving. <span>See it on Loopii.</span></h2>
-        <p>Discover what is happening nearby, join in, and leave the next story for the people who come after you.</p>
+        <h2>Your street is waiting. <span>Open your studio on Loopii.</span></h2>
+        <p>Shoot what you see, hang it in a place that is yours, and let your friends drop by. Your studio grows with every real moment.</p>
         <div class="store-actions">
           <a href="https://apps.apple.com/app/id6760251930" class="store-button store-button-dark" aria-label="Download Loopii on the App Store">
             <span class="store-mark" aria-hidden="true">●</span><span class="store-copy"><small>DOWNLOAD ON THE</small><strong>App Store</strong></span>
